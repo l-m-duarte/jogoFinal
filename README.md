@@ -1,3 +1,5 @@
+# O git ainda não tem a versão mais atual do projeto. Ela está em .zip: https://drive.google.com/file/d/1Um5d0a_4RzVEHByO7xbiNkNPz7kcyeMz/view?usp=sharing
+
 # Defenda os Biomas
 Neste jogo, você seleciona uma região do Brasil para ser seu ponto de partida. O seu objetivo é progredir nível por nível para combater as ameaças à natureza. O esquema de gameplay tem base em outro jogo já famoso, Plants vs. Zombies, onde você tem um tabuleiro e deve colocar plantas que impeçam que as ameaças avancem. Você ganha quando derrota todos no nível, e perde quando deixa um passar à esquerda da tela.
 
